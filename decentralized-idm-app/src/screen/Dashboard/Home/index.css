@@ -1,0 +1,69 @@
+/* Styling for the Home Dashboard Screen. */
+
+.home-component {
+    display: flex;
+    flex-direction: row;
+    height: 90vh;
+    width: 100%;
+}
+
+#home-section-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2.5em;
+}
+
+.left-home-content {
+    width: 60vw;
+}
+
+.right-home-content {
+    background-image: linear-gradient(to right, #4CACE9, #005AA7);
+    opacity: 0.75;
+    width: 40vw;
+}
+
+.web-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+    color: #111B47;
+}
+
+.web-subtitle {
+    font-size: 28px;
+    font-weight: 600;
+    color: #2071B5;
+}
+
+.web-title-component p {
+    font-size: 26px;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    padding-top: 1.5em;
+    padding-right: 3.5em;
+}
+
+.home-buttons button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 27.5vw;
+    height: 9vh;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 24px;
+    border: 2px solid #111B47;
+    background-color: white;
+    cursor: pointer;
+}
+
+#help-support-id {
+    margin-left: 3.5em;
+}

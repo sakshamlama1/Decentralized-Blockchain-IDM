@@ -1,0 +1,102 @@
+/* Styling for the User Settings Component. */
+
+.settings-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.settings-container span {
+    text-align: center;
+    background-color: #2071B5;
+    padding: 1em 0;
+    width: 100%;
+    color: white;
+}
+
+.settings-container span p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.settings-component {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%; 
+    height: 650px;
+    overflow-y: auto;
+}
+
+.account-settings-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 1em 2em;
+}
+
+.account-settings-content input {
+    margin-top: 1em;
+    margin-bottom: 2em;
+    border-radius: 10px;
+    width: 100%;
+    background: #2071B5;
+}
+
+#retention-slider-value {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.settings-button {
+    text-align: center;
+    width: 75vw;
+    height: 8vh;
+    border-radius: 100px;
+    font-weight: bold;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 1em 0;
+}
+
+.settings-content {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+
+#privacy-control-message {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.settings-label {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+#settings-subtitle {
+    width: 100%;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 0.5em;
+    width: 20%;
+    background-color: #2071B5;
+    color: white;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+#help-and-support-link Button {
+    margin-bottom: 0;
+}
+
+.account-settings-content label {
+    font-size: 26px;
+    font-weight: 600;
+    padding-bottom: 0.5em;
+}

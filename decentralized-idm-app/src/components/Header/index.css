@@ -1,0 +1,113 @@
+/* Styling for the Header Components */
+
+.header-component  {
+    min-height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    padding: 0 2.5em;
+}
+
+.header-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+}
+
+.header-title a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    font-weight: bold;
+    color: #111B47;
+}
+
+.logout-btn {
+    cursor: pointer;
+    border: none;
+    background-color: white;
+}
+
+.auth-button-component {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.navlink-l {
+    text-decoration: none;
+    color: black;
+}
+
+.navlink-r {
+    text-decoration: none;
+    color: white;
+}
+
+.navlink-r:hover {
+    color: white;
+}
+
+.navlink-l:hover {
+    color: black;
+}
+
+.header-buttons {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.header-buttons button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 13vw;
+    height: 50px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 22px;
+    border: 2px solid #111B47;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+#secondary {
+    border: 2px solid #111B47;
+    background-color: #111B47;
+    color: white;
+    margin-left: 1.5em;
+    cursor:  pointer;
+}
+
+.user-username {
+    width: 15vw;
+    margin: 0 1vw;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0.25em 1em;
+    border-radius: 25px;
+}
+
+#primary {
+    border: 2px solid #111B47;
+    background-color: white;
+    color: black;
+}
+
+.help-and-support button {
+    width: 15vw;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0.25em 1em;
+    border-radius: 25px;
+}
+  

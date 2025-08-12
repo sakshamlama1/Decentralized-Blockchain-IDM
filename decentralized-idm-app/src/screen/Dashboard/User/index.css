@@ -1,0 +1,67 @@
+/* Styling for the User Dashboard Screen. */
+
+.user-subcontainer {
+    display: flex;
+    flex-direction: row;
+    background-color: #F7F7F7;
+}
+
+.user-directory {
+    width: 25vw;
+    height: 100vh;
+    background-color: #111B47;
+}
+
+.user-directory ul {
+    list-style: none;
+}
+
+.user-directory li {
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    padding: 3vh 0;
+}
+
+.user-directory a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.user-directory li:hover {
+    border-bottom: 3px solid white;    
+}
+
+.user-content {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-box {
+    width: 77.5vw;
+    height: 97vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.user-item-box {
+    width: 77.5vw;
+    height: 97vh;
+    background-color: white;
+}
+
+.user-content p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.user-item-content {
+    display: flex;
+    justify-content: flex-start;
+}

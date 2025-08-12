@@ -1,0 +1,59 @@
+/* Styling for the User View Profile Component. */
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.profile-container span {
+    text-align: center;
+    background-color: #2071B5;
+    padding: 1em 0;
+    width: 100%;
+    color: white;
+}
+
+.profile-container span p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.profile-sub-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1em;
+}
+
+.profile-fixed-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0.15em 0;
+}
+
+.profile-content label {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+.profile-content input {
+    width: 72vw;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid black;
+    font-size: 24px;
+    margin-bottom: 0.5em;
+}

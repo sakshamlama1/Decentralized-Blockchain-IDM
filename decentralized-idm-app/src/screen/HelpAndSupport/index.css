@@ -1,0 +1,36 @@
+/* Styling for the Help and Support Screen. */
+
+.help-and-support-title-component {
+    width: 100vw;
+    height: 20vh;
+    background-color: #DBEEFB; 
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.help-and-support-details {
+    padding: 0.5em 3em;
+    font-size: 24px;
+}
+
+.description-title {
+    font-size: 25px;
+}
+
+.support-btn {
+    width: 100vw;
+    height: 10vh;
+    background-color: #111B47; 
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.guide li {
+    font-weight: bold;
+}

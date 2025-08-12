@@ -1,0 +1,50 @@
+/* Styling for the User View Transactions Component. */
+
+.view-transactions-table {
+    display: flex;
+    flex-direction: column;
+    max-height: 800px; 
+    overflow-y: auto; 
+}
+
+.view-transactions-table span {
+    text-align: center;
+    background-color: #2071B5;
+    padding: 1em 0;
+    width: 100%;
+    color: white;
+}
+
+.view-transactions-table span p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#retention-time-text {
+    font-size: 24px;
+}
+
+th {
+    background-color: #4CACE9;
+    font-size: 22px;
+}
+
+th, td {
+    word-wrap: break-word;
+    text-align: left;
+    padding: 0.5em;
+}
+
+td {
+    font-size: 20px;
+}
+
+tbody tr:hover {
+    background-color: #D9D9D9;
+}
+
+table {
+    table-layout: fixed;
+    width: 100%;
+    border-spacing: 0; 
+}
